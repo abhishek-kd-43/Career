@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Find Government, Private, and Remote jobs in one modern platform." />
+  <title>OnlyJobs | Govt, Private & Remote Jobs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <p class="eyebrow">India-focused opportunities + global remote roles</p>
+      <h1>One Home for <span>Every Job Category</span></h1>
+      <p class="hero-copy">
+        Browse the latest Government jobs, discover Private jobs near you, and apply to Work From Home roles from anywhere.
+      </p>
+    </header>
+
+    <main class="job-layout">
+      <section class="job-section" aria-labelledby="govt-jobs-heading">
+        <div class="section-head">
+          <h2 id="govt-jobs-heading">🔥 Govt Jobs</h2>
+          <span class="section-hint">India</span>
+        </div>
+        <div id="govtJobsContainer" class="job-grid" role="list"></div>
+      </section>
+
+      <section class="job-section" aria-labelledby="private-jobs-heading">
+        <div class="section-head section-head-wrap">
+          <h2 id="private-jobs-heading">💼 Private Jobs Near You</h2>
+          <div class="filter-row" role="group" aria-label="Filter private jobs by city">
+            <button class="filter-btn active" data-location="All" type="button">All</button>
+            <button class="filter-btn" data-location="Bangalore" type="button">Bangalore</button>
+            <button class="filter-btn" data-location="Chennai" type="button">Chennai</button>
+            <button class="filter-btn" data-location="Hyderabad" type="button">Hyderabad</button>
+          </div>
+        </div>
+        <div id="privateJobsContainer" class="job-grid" role="list"></div>
+      </section>
+
+      <section class="job-section" aria-labelledby="remote-jobs-heading">
+        <div class="section-head">
+          <h2 id="remote-jobs-heading">🌍 Work From Home Jobs</h2>
+          <span class="section-hint">Global</span>
+        </div>
+        <div id="remoteJobsContainer" class="job-grid" role="list"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
